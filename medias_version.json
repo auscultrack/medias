@@ -1,17 +1,17 @@
 {
  "formato": "AusculTrack · índice de medias públicas",
  "version_formato": 1,
- "generado": "2026-12-19T10:27:00+0100",
+ "generado": "2026-12-19T12:11:44+0100",
  "redes": {
   "C1C2": {
    "archivo": "C1C2_medias.json",
    "fecha": "2026-12-19",
-   "generado": "2026-12-19T10:26:52+0100"
+   "generado": "2026-12-19T12:11:35+0100"
   },
   "C3": {
    "archivo": "C3_medias.json",
    "fecha": "2026-12-19",
-   "generado": "2026-12-19T10:26:55+0100"
+   "generado": "2026-12-19T12:11:38+0100"
   }
  },
  "horarios": {
